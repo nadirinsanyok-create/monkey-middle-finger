@@ -14,49 +14,28 @@
       width: 100%;
       height: 100%;
       margin: 0;
-      background: #fff;
       overflow: hidden;
+      background: #fff;
     }
 
     body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: clamp(12px, 3vw, 36px);
-      padding: clamp(12px, 4vw, 48px);
+      display: grid;
+      place-items: center;
     }
 
-    .monkey,
-    .qr-code {
+    img {
       display: block;
-      width: min(44vw, 44vh, 520px);
-      height: min(44vw, 44vh, 520px);
+      width: min(82vw, 82vh, 620px);
+      height: min(82vw, 82vh, 620px);
       object-fit: contain;
+      image-rendering: pixelated;
       user-select: none;
       -webkit-user-select: none;
       -webkit-user-drag: none;
     }
-
-    .qr-code {
-      image-rendering: pixelated;
-    }
-
-    @media (max-width: 520px) {
-      body {
-        flex-direction: column;
-        gap: 8px;
-      }
-
-      .monkey,
-      .qr-code {
-        width: min(70vw, 70vh, 420px);
-        height: min(70vw, 70vh, 420px);
-      }
-    }
   </style>
 </head>
 <body>
-  <img class="monkey" src="monkey.svg" alt="">
-  <img class="qr-code" src="qr-code.png" alt="">
+  <img src="qr-code.png" alt="">
 </body>
 </html>
