@@ -27,16 +27,8 @@
 
   <path d="M186 446 Q300 520 414 446" fill="none" stroke="#7d4b31" stroke-width="58" stroke-linecap="round"/>
 
-  <g transform="translate(390 378) rotate(-18)">
-    <rect x="-7" y="-12" width="92" height="76" rx="10" fill="#363636" stroke="#1e1e1e" stroke-width="7"/>
-    <rect x="8" y="3" width="62" height="46" rx="5" fill="#202020"/>
-    <circle cx="39" cy="26" r="17" fill="#5cddff"/>
-    <circle cx="39" cy="26" r="8" fill="#fff"/>
-  </g>
-  <path d="M405 406 Q446 416 469 444" fill="none" stroke="#d8a177" stroke-width="26" stroke-linecap="round"/>
-  <path d="M458 442 Q476 457 490 473" fill="none" stroke="#d8a177" stroke-width="20" stroke-linecap="round"/>
-
-  <path d="M350 286 Q390 296 420 317" fill="none" stroke="#40291f" stroke-width="9" stroke-linecap="round"/>
-  <ellipse cx="421" cy="319" rx="13" ry="18" fill="#302019"/>
-  <circle cx="426" cy="313" r="4" fill="#fff"/>
+  <path d="M433 432 C430 398 429 372 427 344 C424 325 416 312 408 300 C400 288 400 277 408 271 C417 264 427 270 435 282 L438 129 C438 100 449 82 466 83 C483 84 491 100 490 128 L484 276 C499 273 510 282 512 295 C514 308 506 317 495 324 C508 319 521 326 520 339 C519 352 508 359 494 356 L475 350 C479 381 477 411 474 440Z" fill="#d8a177" stroke="#9a6548" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M408 300 C421 293 437 301 448 315 C457 327 452 338 441 343 C430 348 416 340 407 328" fill="#d8a177" stroke="#9a6548" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M415 327 C429 318 445 325 455 339 C464 352 458 364 447 368 C435 373 421 364 413 352" fill="#d8a177" stroke="#9a6548" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M416 352 C429 343 445 350 454 364 C462 376 455 388 443 391 C430 394 418 385 411 374" fill="#d8a177" stroke="#9a6548" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
